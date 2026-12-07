@@ -1,0 +1,47 @@
+<misterromdescription>
+	<name>DoDonPachi Dai-Ou-Jou Tamashii (V201, China)</name>
+	<setname>ddpdojt</setname>
+	<rbf>PGM2</rbf>
+	<rotation>vertical</rotation>
+	<mameversion>277</mameversion>
+	<buttons default="B,A,X,Y,Start,Select,L,R" names="A,B,C,D,-,-,Start,Coin,Pause,SS"/>
+	<switches default="ff">
+		<dip name="Service mode" bits="0" values="1,0" ids="Off,On"/>
+		<dip name="Music"     bits="1" values="0,1" ids="Off,On"/>
+		<dip name="Voice"     bits="2" values="0,1" ids="Off,On"/>
+		<dip name="Free play" bits="3" values="1,0" ids="Off,On"/>
+		<dip name="Stop mode" bits="4" values="1,0" ids="Off,On"/>
+		<dip name="Debug"     bits="7" values="1,0" ids="Off,On"/>
+	</switches>
+	<rom index="0" address="0x30000000" zip="ddpdojt.zip">
+		<part>02 00</part>
+
+		<part>08 00004000 00000000</part>
+		<part name="ddpdoj_igs036_china.rom" crc="5db91464"/>
+
+		<part>03 00200000 00000000</part>
+		<part name="ddpdoj_v201cn.u4" crc="89e4b760"/>
+
+		<part>04 00200000 00000000</part>
+		<part name="ddpdoj_text.u1" crc="f18141d1"/>
+
+		<part>0d 02000000 00000000</part>
+		<part name="ddpdoj_bgl.u23" crc="ff65fdab"/>
+		<part name="ddpdoj_bgh.u24" crc="bb84d2a6"/>
+
+		<part>06 01000000 00000000</part>
+		<part name="ddpdoj_mapl0.u13" crc="bcfbb0fc"/>
+		<part name="ddpdoj_maph0.u15" crc="0cc75d4e"/>
+
+		<part>07 02000000 00000000</part>
+		<part name="ddpdoj_spa0.u9" crc="1232c1b4"/>
+		<part name="ddpdoj_spb0.u18" crc="6a9e2cbf"/>
+
+		<part>05 01000000 00000000</part>
+		<part name="ddpdoj_wave0.u12" crc="2b71a324"/>
+
+		<part>09 00010000 00000000</part>
+		<part name="ddpdojt_sram" crc="af99e304"/>
+	</rom>
+	<nvram index="253" size="65536"/>
+</misterromdescription>
