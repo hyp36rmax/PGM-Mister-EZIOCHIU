@@ -1,0 +1,49 @@
+<misterromdescription>
+	<name>The King of Fighters '98: Ultimate Match HERO (China, V100)</name>
+	<setname>kof98umh</setname>
+	<rbf>PGM2</rbf>
+	<rotation>horizontal</rotation>
+	<mameversion>277</mameversion>
+	<buttons default="B,A,X,Y,Start,Select,L,R" names="A,B,C,D,-,-,Start,Coin,Pause,SS"/>
+	<switches default="ff">
+		<dip name="Service mode" bits="0" values="1,0" ids="Off,On"/>
+		<dip name="Music"     bits="1" values="0,1" ids="Off,On"/>
+		<dip name="Voice"     bits="2" values="0,1" ids="Off,On"/>
+		<dip name="Free play" bits="3" values="1,0" ids="Off,On"/>
+		<dip name="Stop mode" bits="4" values="1,0" ids="Off,On"/>
+		<dip name="Debug"     bits="7" values="1,0" ids="Off,On"/>
+	</switches>
+	<rom index="0">
+		<part>01 07</part>
+	</rom>
+	<rom index="0" address="0x30000000" zip="kof98umh.zip">
+		<part>01 07</part>
+		<part>08 00004000 00000000</part>
+		<part name="kof98umh_internal_rom.bin" crc="3ed2e50f"/>
+		<part>03 01000000 00000000</part>
+		<part name="kof98umh_v100cn.u4" crc="2ea91e3b"/>
+		<part>04 00200000 00000000</part>
+		<part name="ig-d3_text.u1" crc="9a0ea82e"/>
+		<part>09 00010000 00000000</part>
+		<part name="kof98umh_sram" crc="60460ed9"/>
+	</rom>
+	<rom index="0" address="0x38000000" zip="kof98umh.zip">
+		<part name="ig-d3_wave0.u12" crc="edf2332d"/>
+		<part name="ig-d3_wave1.u11" crc="62321b20"/>
+	</rom>
+	<rom index="0" address="0x32000000" zip="kof98umh.zip">
+		<part name="ig-d3_mapl0.u13" crc="5571d63e" length="0x2000000"/>
+		<part name="ig-d3_maph0.u15" crc="0da7b1b8" length="0x2000000"/>
+	</rom>
+	<rom index="0" address="0x28000000" zip="kof98umh.zip">
+		<interleave output="32">
+			<part name="ig-d3_spa0.u9" crc="cfef8f7d" map="0021"/>
+			<part name="ig-d3_spb0.u18" crc="f199d5c8" map="2100"/>
+		</interleave>
+	</rom>
+	<rom index="0" address="0x36000000" zip="kof98umh.zip">
+		<part name="ig-d3_spa2.u10" crc="03bfd35c" length="0x1000000"/>
+		<part name="ig-d3_spb2.u20" crc="9aaa840b" length="0x1000000"/>
+	</rom>
+	<nvram index="253" size="65536"/>
+</misterromdescription>

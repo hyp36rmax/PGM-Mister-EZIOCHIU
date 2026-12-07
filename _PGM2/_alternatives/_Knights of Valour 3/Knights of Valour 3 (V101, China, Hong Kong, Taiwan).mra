@@ -1,0 +1,53 @@
+<misterromdescription>
+	<name>Knights of Valour 3 (V101, China, Hong Kong, Taiwan)</name>
+	<setname>kov3_101</setname>
+	<rbf>PGM2</rbf>
+	<rotation>horizontal</rotation>
+	<mameversion>277</mameversion>
+	<buttons default="B,A,X,Y,Start,Select,L,R" names="A,B,C,D,-,-,Start,Coin,Pause,SS"/>
+	<switches default="ff">
+		<dip name="Service mode" bits="0" values="1,0" ids="Off,On"/>
+		<dip name="Music"     bits="1" values="0,1" ids="Off,On"/>
+		<dip name="Voice"     bits="2" values="0,1" ids="Off,On"/>
+		<dip name="Free play" bits="3" values="1,0" ids="Off,On"/>
+		<dip name="Stop mode" bits="4" values="1,0" ids="Off,On"/>
+		<dip name="Debug"     bits="7" values="1,0" ids="Off,On"/>
+	</switches>
+	<rom index="0">
+		<part>01 05</part>
+	</rom>
+	<rom index="0" address="0x30000000" zip="kov3_101.zip|kov3.zip">
+		<part>01 05</part>
+
+		<part>04 00200000 00000000</part>
+		<part name="kov3_text.u1" crc="198b52d6"/>
+
+		<part>0d 02000000 00000000</part>
+		<part name="kov3_bgl.u6" crc="49a4c5bc"/>
+		<part name="kov3_bgh.u7" crc="adc1aff1"/>
+
+		<part>06 04000000 00000000</part>
+		<part name="kov3_mapl0.u15" crc="9e569bf7"/>
+		<part name="kov3_maph0.u16" crc="6f200ad8"/>
+
+		<part>05 04000000 00000000</part>
+		<part name="kov3_wave0.u13" crc="aa639152"/>
+
+		<part>09 00010000 00000000</part>
+		<part name="kov3_sram" crc="d9608102"/>
+	</rom>
+	<rom index="0" address="0x28000000" zip="kov3_101.zip|kov3.zip">
+		<interleave output="32">
+			<part name="kov3_spa0.u17" crc="3a1e58a9" map="0021"/>
+			<part name="kov3_spb0.u10" crc="90396065" map="2100"/>
+		</interleave>
+	</rom>
+	<rom index="0" address="0x3c000000" zip="kov3_101.zip|kov3.zip">
+		<part>01 05</part>
+		<part>08 00004000 00000000</part>
+		<part name="kov3_igs036_china.rom" crc="c7d33764"/>
+		<part>03 00800000 00000000</part>
+		<part name="kov3_v101.bin" crc="d6664449"/>
+	</rom>
+	<nvram index="253" size="65536"/>
+</misterromdescription>

@@ -1,0 +1,26 @@
+<misterromdescription>
+	<name>Knights of Valour 2 New Legend (V300, Oversea)</name>
+	<setname>kov2nl_300</setname>
+	<rbf>PGM2</rbf>
+	<rotation>horizontal</rotation>
+	<mameversion>277</mameversion>
+	<buttons default="B,A,X,Y,Start,Select,L,R" names="A,B,C,D,-,-,Start,Coin,Pause,SS"/>
+	<switches default="ff05">
+		<dip name="Service mode" bits="0" values="1,0" ids="Off,On"/>
+		<dip name="Music" bits="1" values="0,1" ids="Off,On"/><dip name="Voice" bits="2" values="0,1" ids="Off,On"/>
+		<dip name="Free play" bits="3" values="1,0" ids="Off,On"/><dip name="Stop mode" bits="4" values="1,0" ids="Off,On"/>
+		<dip name="Debug" bits="7" values="1,0" ids="Off,On"/>
+		<dip name="Region" bits="8,15" values="0,1,2,3,4,5" ids="China,Taiwan,Japan (Alta License),Korea,Hong Kong,Oversea"/>
+	</switches>
+	<rom index="0" address="0x30000000" zip="kov2nl_300.zip|kov2nl.zip">
+		<part>01 02</part>
+		<part>08 00004000 00000000</part><part name="kov2nl_igs036_oversea.rom" crc="25ec60cd"/>
+		<part>03 00800000 00000000</part><part name="kov2nl_v300fa.u7" crc="08da7552"/>
+		<part>04 00200000 00000000</part><part name="ig-a3_text.u4" crc="214530ff"/>
+		<part>0d 01000000 00000000</part><part name="ig-a3_bgl.u35" crc="2d46b1f6"/><part name="ig-a3_bgh.u36" crc="df710c36"/>
+		<part>06 02000000 00000000</part><part name="ig-a3_bml.u12" crc="0bf63836"/><part name="ig-a3_bmh.u16" crc="4a378542"/>
+		<part>07 04000000 00000000</part><part name="ig-a3_cgl.u18" crc="8d923e1f"/><part name="ig-a3_cgh.u26" crc="5b6fbf3f"/>
+		<part>05 02000000 00000000</part><part name="ig-a3_sp.u37" crc="45cdf422"/>
+		<part>09 00010000 00000000</part><part name="gsyx_nvram" crc="22400c16"/>
+	</rom>
+</misterromdescription>
