@@ -1,12 +1,12 @@
-# PGM MiSTer FPGA Community Preservation Project
+# PGM & PGM2 MiSTer FPGA Community Preservation Project
 
-PGM MiSTer FPGA Core originally developed by Eizo Chiu (https://github.com/eziochiu/).
+The PGM and PGM2 MiSTer FPGA cores were originally developed by Eizo Chiu ([GitHub](https://github.com/eziochiu/)).
 
-This repository is based on the latest publicly released version available as of August 18, 2026.
+The PGM collection is based on the latest publicly released version available as of August 18, 2026. This repository also includes a PGM2 preservation collection, with its own MRAs, alternative MRAs, and core files under `_PGM2`.
 
-The purpose of this repository is to preserve the latest publicly available release and aggregate community testing, compatibility reports, bug reports, and technical feedback should Eizo Chiu choose to continue development of the core in the future.
+The purpose of this repository is to preserve these publicly available releases and aggregate community testing, compatibility reports, bug reports, and technical feedback should Eizo Chiu choose to continue development of either core in the future.
 
-All original credit for the PGM MiSTer FPGA Core belongs to Eizo Chiu. This repository is intended solely as a community preservation and feedback resource.
+All original credit for the PGM and PGM2 MiSTer FPGA cores belongs to Eizo Chiu. This repository is intended solely as a community preservation and feedback resource.
 
 # Original README by Eizo Chiu
 
