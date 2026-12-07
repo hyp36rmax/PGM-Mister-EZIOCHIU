@@ -1,13 +1,12 @@
-# PGM MiSTer FPGA 社区维护与资料保存项目
+# PGM 与 PGM2 MiSTer FPGA 社区维护与资料保存项目
 
-PGM MiSTer FPGA Core 最初由 Eizo Chiu 开发（https://github.com/eziochiu/）。
+PGM 和 PGM2 MiSTer FPGA 核心最初均由 Eizo Chiu 开发（[GitHub](https://github.com/eziochiu/)）。
 
-本仓库基于截至 2026 年 8 月 18 日最后一次公开发布的版本建立。
+PGM 保存内容基于截至 2026 年 8 月 18 日最新公开发布的版本。本仓库还收录了 PGM2 保存内容，其 MRA 文件、替代版本 MRA 文件及核心文件独立存放于 `_PGM2` 目录下。
 
-本仓库的目的是保存该核心最后公开可获取的版本，并汇总社区测试结果、兼容性报告、错误报告以及技术反馈，以便在 Eizo Chiu 未来选择继续开发该核心时，能够为其提供参考和支持。
+本仓库的目的是保存这些公开发布的版本，并汇总社区测试结果、兼容性报告、错误报告以及技术反馈，以便在 Eizo Chiu 未来选择继续开发其中任一核心时，为其提供参考和支持。
 
-PGM MiSTer FPGA Core 的所有原创开发成果及相关贡献均归 Eizo Chiu 所有。本仓库仅作为社区资料保存与反馈收集的平台。
-
+PGM 和 PGM2 MiSTer FPGA 核心的所有原创开发功劳均归于 Eizo Chiu。本仓库仅作为社区资料保存与反馈收集的平台。
 
 ## Eizo Chiu 原始 README
 
